@@ -43,3 +43,7 @@ student_system.exe
 
 - A `students.dat` file will be automatically created in the same directory when the first record is added.
 - This project is intended as a learning exercise to demonstrate file handling, structs/classes, and basic CRUD operations in C++.
+
+Author Amar
+
+Developed as part of the Thiranex Internship Program.  
